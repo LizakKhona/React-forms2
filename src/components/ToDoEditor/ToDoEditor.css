@@ -1,0 +1,27 @@
+.textarea {
+    border: 3px solid lightgray;
+    border-radius: 15px;
+    resize: none;
+    width: 300px;
+    height: 200px;
+    display: block;
+    color: lightgray;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 180px;
+}
+
+.btn {
+    border: none;
+    border-radius: 15px;
+    padding: 15px;
+    margin-top: 15px;
+    width: 150px;
+    color: black;
+    background-color: gray;
+}
