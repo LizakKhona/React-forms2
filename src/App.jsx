@@ -1,4 +1,4 @@
-import { Component } from 'react'
+ import { Component } from 'react'
 import './App.css'
 import { ToDoEditor } from './components/ToDoEditor/ToDoEditor'
 import { ToDoList } from './components/ToDoList/ToDoList';
